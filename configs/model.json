@@ -1,0 +1,11 @@
+{
+  "model_name": "efficientnet_b0",
+  "input_channels": 3,
+  "num_classes": 1,
+  "pretrained": true,
+  "pretrained_weights": "IMAGENET1K_V1",
+  "head_hidden_units": 128,
+  "head_dropout_before_dense": 0.5,
+  "head_dropout_after_dense": 0.3,
+  "output_activation": "sigmoid"
+}

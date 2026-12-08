@@ -1,0 +1,11 @@
+{
+  "batch_size": 16,
+  "num_workers": 0,
+  "verify_sha256_on_first_load": true,
+  "include_provisional_folder_label": false,
+  "transforms": {
+    "image_size": [224, 224],
+    "horizontal_flip_probability": 0.0,
+    "normalize": null
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "dataset_root": "archive/IMAGES",
+  "image_extensions": [".png", ".jpg", ".jpeg", ".tif", ".tiff", ".bmp", ".webp"],
+  "metadata_extensions": [".csv", ".tsv", ".xlsx", ".xls", ".json", ".xml"],
+  "reports_dir": "reports",
+  "progress_every": 1000,
+  "hash_duplicates": true
+}
